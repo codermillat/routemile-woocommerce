@@ -52,14 +52,13 @@ Be respectful and professional in all interactions.
 
 ## Testing
 
-Run the test suite before submitting changes:
+From the repository root, run the standalone test suite before submitting changes:
 
 ```bash
-cd wp-content/plugins/routemile-woocommerce
-php tests/FXWTestRunner.php
+php tests/RouteWTestRunner.php
 ```
 
-All 118 tests must pass.
+The runner requires the PHP CLI with the Tokenizer extension enabled, but does not require a WordPress installation. All tests must pass.
 
 ## Pull Request Process
 
