@@ -18,12 +18,12 @@ Be respectful and professional in all interactions.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/codermillat/RouteMile-for-WooCommerce.git
+   git clone https://github.com/codermillat/routemile-woocommerce.git
    ```
 
 2. Copy to your WordPress plugins directory:
    ```bash
-   cp -r RouteMile-for-WooCommerce /path/to/wordpress/wp-content/plugins/
+   cp -r routemile-woocommerce /path/to/wordpress/wp-content/plugins/
    ```
 
 3. Activate the plugin in WordPress admin
